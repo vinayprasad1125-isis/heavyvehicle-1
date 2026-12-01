@@ -1,0 +1,33 @@
+{
+  "stream_url": "http://10.28.135.120:81/stream",
+  "snapshot_url": "http://10.28.135.120/capture",
+  "sensor_zone_url": "http://192.168.1.10/camera-zone",
+  "zone_heartbeat_interval_s": 0.75,
+  "zone_debounce_frames": 2,
+  "zone_min_overlap_pixels": 20,
+  "width_m": 2.5,
+  "forward_distance_m": 4.0,
+  "depth_m": 1.0,
+  "inference_interval_s": 0.2,
+  "inference_width": 320,
+  "ground_labels": [
+    "road",
+    "sidewalk",
+    "earth",
+    "field",
+    "sand",
+    "land",
+    "dirt track"
+  ],
+  "excluded_labels": [
+    "person",
+    "car",
+    "bus",
+    "truck",
+    "van",
+    "bicycle",
+    "motorcycle"
+  ],
+  "show_ground_mask": false,
+  "model_id": "nvidia/segformer-b0-finetuned-ade-512-512"
+}

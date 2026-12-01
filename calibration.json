@@ -1,0 +1,21 @@
+{
+  "description": "Normalized image points: far-left, far-right, near-right, near-left",
+  "points": [
+    [
+      0.0,
+      0.447699
+    ],
+    [
+      0.987461,
+      0.430962
+    ],
+    [
+      0.996865,
+      0.958159
+    ],
+    [
+      0.009404,
+      0.987448
+    ]
+  ]
+}

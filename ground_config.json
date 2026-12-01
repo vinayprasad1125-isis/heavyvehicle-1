@@ -1,0 +1,41 @@
+{
+  "method": "lab_adaptive",
+  "processing_width": 320,
+  "roi": [
+    [
+      0.153605,
+      0.158996
+    ],
+    [
+      0.793103,
+      0.209205
+    ],
+    [
+      0.749216,
+      0.870293
+    ],
+    [
+      0.247649,
+      0.74477
+    ]
+  ],
+  "lab_tolerance": [
+    22,
+    18,
+    24
+  ],
+  "max_saturation": 210,
+  "min_value": 25,
+  "min_region_area_ratio": 0.08,
+  "confidence_threshold": 0.38,
+  "morphology_kernel": 7,
+  "smoothing": 0.72,
+  "boundary_margin_ratio": 0.04,
+  "failure_limit": 12,
+  "show_mask": true,
+  "reference_lab": [
+    202.0,
+    124.0,
+    130.0
+  ]
+}
